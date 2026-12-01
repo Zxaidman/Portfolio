@@ -1,8 +1,8 @@
-# Zaid Shaikh — BIM Specialist Modeller & Coordinator
+# Zaid Shaikh — Senior BIM Modeller
 
 **Portfolio:** https://zxaidman.github.io/Portfolio/
 
-I turn 2D drawings into Revit models a site team can build from. Three years modelling live Mumbai projects at Computer Help, with a core in Revit Structure and rebar: concrete modelled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks.
+I turn 2D drawings into Revit models a site team can build from. Senior BIM Modeller at Computer Help (since Jul 2024; BIM Modeller, Quantity Surveyor & BBS Detailer from Aug 2023), with three years on live Mumbai projects and a core in Revit Structure and rebar: concrete modelled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks.
 
 ## Contact
 

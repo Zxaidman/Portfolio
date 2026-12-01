@@ -1,8 +1,8 @@
 {
   "name": "Zaid Shaikh",
-  "role": "BIM Specialist Modeller & Coordinator",
+  "role": "Senior BIM Modeller",
   "headline": "I turn 2D drawings into Revit models a site team can build from.",
-  "intro": "Three years modelling live Mumbai projects at Computer Help. My core is Revit Structure and rebar: concrete modelled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks before anything reaches site.",
+  "intro": "Senior BIM Modeller at Computer Help, with three years on live Mumbai projects. My core is Revit Structure and rebar: concrete modelled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks before anything reaches site. I also write pyRevit tools that automate repetitive Revit work and have trained 8 colleagues in Revit.",
   "location": "Kurla, Mumbai",
   "email": "shaikhzaid81.20@gmail.com",
   "linkedin": "https://linkedin.com/in/zaid-shaikh-80a088208",
@@ -16,16 +16,28 @@
   ],
   "experience": [
     {
-      "role": "BIM Modeller, Quantity Surveyor & BBS Detailer",
+      "role": "Senior BIM Modeller | AI Automation Specialist",
       "org": "Computer Help, Navi Mumbai",
-      "from": "Aug 2023",
+      "from": "Jul 2024",
       "to": "Present",
       "points": [
-        "Convert 2D AutoCAD concepts into detailed architectural and structural Revit models, with concrete and rebar modelled precisely enough to extract bar bending schedules.",
-        "Federate architectural, structural and MEPF models and run Navisworks clash detection so conflicts are resolved before construction.",
-        "Extract bills of quantities from Revit and issue floor plans, GFC shop drawings and as-built sets.",
-        "Help the BIM manager set day-to-day standards and train architects and junior engineers in Revit.",
-        "Build parametric Revit families for the office library and render models for client presentations."
+        "Lead structural and rebar modelling on high-rise residential and commercial projects, issuing beam, slab, column and footing bar bending schedules to GFC standard.",
+        "Combine architectural, structural and MEPF models in Navisworks and resolve clashes with consultants before work starts on site.",
+        "Run the team's ACC setup: publish models, share packages and bring in other disciplines' models.",
+        "Write pyRevit tools that automate Revit tasks which used to take hours or days by hand, and built a web-based BIM app for the team.",
+        "Trained 8 team members in Revit, including 4 mentored one-to-one in Structure and Rebar BIM.",
+        "Help the BIM manager set standards and quality checks, build parametric families for the office library and render models for client presentations."
+      ]
+    },
+    {
+      "role": "BIM Modeller | Quantity Surveyor & BBS Detailer",
+      "org": "Computer Help, Navi Mumbai",
+      "from": "Aug 2023",
+      "to": "Jul 2024",
+      "points": [
+        "Converted 2D AutoCAD drawings into architectural and structural Revit models.",
+        "Modelled concrete and rebar accurately enough to pull bar bending schedules straight from the model.",
+        "Extracted bills of quantities and issued floor plans, GFC shop drawings and as-built sets."
       ]
     }
   ],
@@ -33,6 +45,7 @@
     { "group": "Modelling", "items": ["Revit Structure", "Revit Architecture", "Rebar detailing", "Parametric families"] },
     { "group": "Coordination", "items": ["Navisworks clash detection", "MEPF federation", "2D to 3D conversion", "BIM standards"] },
     { "group": "Deliverables", "items": ["Bar bending schedules", "BOQ extraction", "GFC shop drawings", "As-built drawings", "IFC export"] },
+    { "group": "Automation", "items": ["Python with pyRevit", "Web-based BIM tools", "ACC / Autodesk Forma"] },
     { "group": "Software", "items": ["Autodesk Revit", "Navisworks", "AutoCAD", "RC-CADS", "MS Excel"] }
   ],
   "education": [

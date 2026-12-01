@@ -1,7 +1,7 @@
 {
   "_readme": "Content for the permanent signature sections (scroll stage HUD cards and skill cards). Edit by hand; the scheduled job never edits this file. glyph = an icon key from scripts/signature.py GLYPHS. link = an anchor on the page that shows evidence for the skill.",
   "stage": {
-    "eyebrow": "BIM Specialist Modeller & Coordinator",
+    "eyebrow": "Senior BIM Modeller",
     "hint": "Scroll to build",
     "meter_label": "Built",
     "cards": [
