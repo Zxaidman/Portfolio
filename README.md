@@ -1,13 +1,13 @@
-# Zaid Shaikh — Senior BIM Modeller
+# Zaid Shaikh — Senior BIM Modeler
 
 **Portfolio:** https://zxaidman.github.io/Portfolio/
 
-I turn 2D drawings into Revit models a site team can build from. Senior BIM Modeller at Computer Help (since Jul 2024; BIM Modeller, Quantity Surveyor & BBS Detailer from Aug 2023), with three years on live Mumbai projects and a core in Revit Structure and rebar: concrete modelled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks.
+I turn 2D drawings into Revit models a site team can build from. Senior BIM Modeler at Computer Help (since Jul 2024; BIM Modeler, Quantity Surveyor & BBS Detailer from Aug 2023), with 3.5+ years on live building projects and a core in Revit Structure and rebar: concrete modeled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks.
 
 ## Contact
 
 - Email: [shaikhzaid81.20@gmail.com](mailto:shaikhzaid81.20@gmail.com)
-- LinkedIn: [linkedin.com/in/zaid-shaikh-80a088208](https://linkedin.com/in/zaid-shaikh-80a088208)
+- LinkedIn: [linkedin.com/in/zaid-shaikh-anon](https://linkedin.com/in/zaid-shaikh-anon)
 - Location: Kurla, Mumbai
 
 ## A site that keeps changing
@@ -21,6 +21,6 @@ Scroll the first screen and a BIM model assembles itself: columns, beams and sla
 
 Each version is numbered and recorded: see the [changelog](CHANGELOG.md) and the [design history](design/HISTORY.md). No design is ever repeated, and every past design is kept.
 
-Projects were modelled with the Computer Help BIM team. Client and project names are kept confidential; projects are shown by building type and city only.
+Projects were modeled with the Computer Help BIM team. Client and project names are kept confidential; projects are shown by building type and city only.
 
 Licensed under GPL-3.0.

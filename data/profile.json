@@ -1,55 +1,113 @@
 {
   "name": "Zaid Shaikh",
-  "role": "Senior BIM Modeller",
-  "headline": "I turn 2D drawings into Revit models a site team can build from.",
-  "intro": "Senior BIM Modeller at Computer Help, with three years on live Mumbai projects. My core is Revit Structure and rebar: concrete modelled to the bar, bar bending schedules taken straight off the model, and clash-free MEPF coordination in Navisworks before anything reaches site. I also write pyRevit tools that automate repetitive Revit work and have trained 8 colleagues in Revit.",
+  "role": "Senior BIM Modeler",
+  "headline": "I turn consultant inputs and 2D CAD drawings into clean Revit models that site teams can work from directly.",
+  "intro": "Senior BIM Modeler at Computer Help with 3.5+ years of hands-on experience on live building projects. I turn consultant inputs and 2D CAD drawings into clean Revit models that site teams can work from directly.",
   "location": "Kurla, Mumbai",
   "email": "shaikhzaid81.20@gmail.com",
-  "linkedin": "https://linkedin.com/in/zaid-shaikh-80a088208",
+  "linkedin": "https://www.linkedin.com/in/zaid-shaikh-anon",
   "employer": "Computer Help",
   "employerUrl": "https://buildingsoftware.in",
   "available": true,
   "stats": [
-    { "value": "3 yrs", "label": "on live projects" },
-    { "value": "LOD 350", "label": "structural detail" },
-    { "value": "BBS + BOQ", "label": "straight from the model" }
+    {
+      "value": "3.5+ yrs",
+      "label": "on live projects"
+    },
+    {
+      "value": "LOD 350",
+      "label": "structural detail"
+    },
+    {
+      "value": "BBS + BOQ",
+      "label": "straight from the model"
+    }
   ],
   "experience": [
     {
-      "role": "Senior BIM Modeller | AI Automation Specialist",
+      "role": "Senior BIM Modeler (3+ yrs)",
       "org": "Computer Help, Navi Mumbai",
-      "from": "Jul 2024",
+      "from": "Aug 2023",
       "to": "Present",
       "points": [
-        "Lead structural and rebar modelling on high-rise residential and commercial projects, issuing beam, slab, column and footing bar bending schedules to GFC standard.",
-        "Combine architectural, structural and MEPF models in Navisworks and resolve clashes with consultants before work starts on site.",
-        "Run the team's ACC setup: publish models, share packages and bring in other disciplines' models.",
-        "Write pyRevit tools that automate Revit tasks which used to take hours or days by hand, and built a web-based BIM app for the team.",
-        "Trained 8 team members in Revit, including 4 mentored one-to-one in Structure and Rebar BIM.",
-        "Help the BIM manager set standards and quality checks, build parametric families for the office library and render models for client presentations."
+        "Model concrete and reinforcement to GFC standard across high-rise residential and commercial buildings, pulling beam, slab, column, and footing BBS and BOQs straight from Revit.",
+        "Issue coordinated floor plans, GFC shop drawings, and as-built drawing sets for site work.",
+        "Combine architectural, structural, and MEPF models in Navisworks to catch and clear clashes with consultants before work starts on site.",
+        "Join online client meetings after handover and during live projects to coordinate structural BIM updates with structural designers, architects, and the BIM team.",
+        "Handle the team's ACC setup, including publishing models, sharing packages, and linking files from other disciplines.",
+        "Build Revit plugins and web-based BIM tools to cut down repetitive modeling work, along with parametric office families and client renders.",
+        "Support the BIM Manager on standards and quality checks, and trained 8 colleagues in Revit (mentoring 4 on Structure and Rebar BIM)."
       ]
     },
     {
-      "role": "BIM Modeller | Quantity Surveyor & BBS Detailer",
+      "role": "BIM Modeler Intern (Live Project Training, 3 mos)",
       "org": "Computer Help, Navi Mumbai",
-      "from": "Aug 2023",
-      "to": "Jul 2024",
+      "from": "Jun 2023",
+      "to": "Aug 2023",
       "points": [
-        "Converted 2D AutoCAD drawings into architectural and structural Revit models.",
-        "Modelled concrete and rebar accurately enough to pull bar bending schedules straight from the model.",
-        "Extracted bills of quantities and issued floor plans, GFC shop drawings and as-built sets."
+        "Spent 3 months working on 3D Revit modeling and live building project deliverables before moving into my full-time role."
       ]
     }
   ],
   "skills": [
-    { "group": "Modelling", "items": ["Revit Structure", "Revit Architecture", "Rebar detailing", "Parametric families"] },
-    { "group": "Coordination", "items": ["Navisworks clash detection", "MEPF federation", "2D to 3D conversion", "BIM standards"] },
-    { "group": "Deliverables", "items": ["Bar bending schedules", "BOQ extraction", "GFC shop drawings", "As-built drawings", "IFC export"] },
-    { "group": "Automation", "items": ["Python with pyRevit", "Web-based BIM tools", "ACC / Autodesk Forma"] },
-    { "group": "Software", "items": ["Autodesk Revit", "Navisworks", "AutoCAD", "RC-CADS", "MS Excel"] }
+    {
+      "group": "Modeling",
+      "items": [
+        "Revit Structure",
+        "Revit Architecture",
+        "LOD 350",
+        "Rebar detailing",
+        "Parametric families"
+      ]
+    },
+    {
+      "group": "Coordination",
+      "items": [
+        "Navisworks clash detection",
+        "MEPF federation",
+        "ACC / Autodesk Forma",
+        "BIM standards"
+      ]
+    },
+    {
+      "group": "Deliverables",
+      "items": [
+        "Bar bending schedules (BBS)",
+        "BOQ extraction",
+        "GFC shop drawings",
+        "As-built drawings",
+        "IFC export"
+      ]
+    },
+    {
+      "group": "Automation",
+      "items": [
+        "Python with pyRevit",
+        "Revit C# Plugin",
+        "Web-based BIM tools"
+      ]
+    },
+    {
+      "group": "Software",
+      "items": [
+        "Autodesk Revit",
+        "Navisworks",
+        "AutoCAD",
+        "CADS RC",
+        "MS Excel",
+        "MS Word"
+      ]
+    }
   ],
   "education": [
-    { "title": "Bachelor of Accounting and Finance", "detail": "CGPI 9.1, Shobha Jayaram Shetty College, Mumbai", "years": "2020–2023" }
+    {
+      "title": "Bachelor of Accounting and Finance (BAF)",
+      "detail": "CGPI 9.13, Shobha Jayaram Shetty College, Mumbai",
+      "years": "2020 - 2023"
+    }
   ],
-  "languages": ["Hindi", "English", "Marathi"]
+  "languages": [
+    "Hindi",
+    "English"
+  ]
 }

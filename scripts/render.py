@@ -208,14 +208,14 @@ def leader(profile: dict) -> str:
                   for x in profile["education"])
     return f"""
 <section class="sec sec-leader" id="about" aria-labelledby="leader-title">
-  {section_head("about", "leader-title", "The practice", "Concrete, modelled to the bar")}
+  {section_head("about", "leader-title", "The practice", "Concrete, modeled to the bar")}
   <div class="leader-grid">
     <div class="leader-body">
       <p class="leader-lede"><span class="dropcap" aria-hidden="true">{drop}</span><span class="sr">{drop}</span>{rest}</p>
       <div class="cv">{jobs}</div>
     </div>
     <aside class="leader-aside">
-      <blockquote class="pull"><p>“Rebar modelled precisely enough to schedule straight from the model.”</p></blockquote>
+      <blockquote class="pull"><p>“Rebar modeled precisely enough to schedule straight from the model.”</p></blockquote>
       <dl class="disciplines">{skills}</dl>
       <div class="edu">
         <h3 class="mono">Education</h3>{edu}
@@ -293,7 +293,7 @@ def works(projects: list[dict], featured: dict) -> str:
     plates = "".join(feature_plate(p, i) for i, p in enumerate(projects, start=1))
     return f"""
 <section class="sec sec-works" id="projects" aria-labelledby="works-title">
-  {section_head("projects", "works-title", f"Selected works · {len(projects)} buildings", "Modelled for Mumbai site teams", note="Every building I modelled with the Computer Help BIM team, under a neutral plate number. Open a plate to walk its views.")}
+  {section_head("projects", "works-title", f"Selected works · {len(projects)} buildings", "Modeled for Mumbai site teams", note="Every building I modeled with the Computer Help BIM team, under a neutral plate number. Open a plate to walk its views.")}
   {lead_feature(featured)}
   <div class="rubric" role="group" aria-label="Filter works by programme">{chips}</div>
   <ol class="feature-index" aria-live="polite">{plates}</ol>
@@ -344,7 +344,7 @@ def appendix(bbs: list[dict]) -> str:
             f'Show all {len(bbs)} drawings</button>') if len(bbs) > 8 else ""
     return f"""
 <section class="sec sec-appendix" id="rebar" aria-labelledby="rebar-title">
-  {section_head("rebar", "rebar-title", f"Technical appendix · {len(bbs)} drawings", "Reinforcement, scheduled off the model", note="Beam, column, footing and slab reinforcement, detailed in Revit and RC-CADS and scheduled straight from the model.")}
+  {section_head("rebar", "rebar-title", f"Technical appendix · {len(bbs)} drawings", "Reinforcement, scheduled off the model", note="Beam, column, footing and slab reinforcement, detailed in Revit and CADS RC and scheduled straight from the model.")}
   <ol class="app-list" data-collapsed="true">{"".join(items)}</ol>
   {more}
 </section>"""
@@ -503,7 +503,7 @@ def build() -> Path:
 </main>
 <footer class="foot">
   <p class="mono">{e(system.get("name", ""))} · rev {v} · data date {e(fmt_date(site["date"]))}</p>
-  <p>Projects modelled at {e(profile["employer"])}. Build-up soundtracks from Mixkit. <a href="{CHANGELOG_URL}" rel="noopener">Edition history</a></p>
+  <p>Projects modeled at {e(profile["employer"])}. Build-up soundtracks from Mixkit. <a href="{CHANGELOG_URL}" rel="noopener">Edition history</a></p>
 </footer>
 
 <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
