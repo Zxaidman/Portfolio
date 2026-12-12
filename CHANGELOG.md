@@ -1,3 +1,9 @@
+## [8.0.0] — 2026-12-12
+- **Design system (`Gridline`)**: Card-based mobile & desktop redesign with zero horizontal scroll (`overflow-x: clip`, responsive `min(100%, ...)` grids).
+- **Tag & Highlight System**: Explicit `.tag`, `.tag--accent`, `.tag--highlight`, and `.card--highlight` primitives across Experience, Skills, Projects, and Technical Sheets.
+- **DX / AX**: Refactored `assets/js/main.js` and `scripts/render.py` so each function performs one action.
+- **A1 Technical Sheets**: Added title-block-hidden Architectural (`A1-AR-01`) and Structural (`A1-ST-01`) sheet previews and PDFs (`data/sheets.json`, `media/sheets/`).
+
 # Changelog
 
 All notable changes. Versions follow SemVer (MAJOR.MINOR.PATCH).

@@ -1,16 +1,8 @@
 /* ==========================================================================
-   Zaid Shaikh portfolio — main.js (v7.1.0 "Datum")
-   Progressive enhancement only: every opener is a real link to its image or
-   video, every section reads top to bottom, and the page works without JS.
-   Modules:
-     spy      — Contents / running head: track the section being read
-     paper    — switch the paper (theme) edition (this visit only)
-     counters — key figures count up once when they enter
-     rubric   — filter Selected Works by programme type
-     films    — build-up plates preview muted on hover
-     appendix — show / hide the extra reinforcement drawings
-     reveal   — "ink set" fallback for browsers without CSS view() timelines
-     viewer   — gallery / video dialog with keyboard navigation
+   Zaid Shaikh portfolio — main.js (v8.0.0 "Gridline")
+   Design principle: one function performs one action.
+   Progressive enhancement only: every opener is a real link, every section
+   reads top to bottom, and the page works without JavaScript.
    ========================================================================== */
 (() => {
   "use strict";
@@ -20,253 +12,322 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const viewTimeline = typeof CSS !== "undefined" && CSS.supports && CSS.supports("animation-timeline: view()");
   const mediaBase = document.documentElement.dataset.mediaBase || "media/";
-  const mediaUrl = (path) => {
-    const value = String(path || "");
-    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(value)) return value;
-    return mediaBase + value.replace(/^\/?media\//, "");
-  };
 
   document.documentElement.classList.add("js");
 
-  function safePlay(video) {
+  /* ---------- Media & playback helpers ---------- */
+  function getMediaUrl(path) {
+    const value = String(path || "");
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(value)) return value;
+    return mediaBase + value.replace(/^\/?media\//, "");
+  }
+
+  function playVideoSafely(video) {
     const p = video.play();
-    if (p && typeof p.catch === "function") p.catch(() => { /* autoplay blocked: poster stays */ });
+    if (p && typeof p.catch === "function") p.catch(() => {});
   }
 
-  /* ---------- Contents / running head: scroll-spy ---------- */
-  function spy() {
+  /* ---------- Scroll spy ---------- */
+  function getSpyLabel(anchor) {
+    const title = anchor.querySelector(".toc-title");
+    return (title ? title.textContent : anchor.textContent).trim();
+  }
+
+  function updateScrollSpy(targets, nowEl, state) {
+    const mark = window.innerHeight * 0.32;
+    let hit = null;
+    targets.forEach((t) => {
+      if (t.el.getBoundingClientRect().top <= mark) hit = t;
+    });
+    if (hit === state.current) return;
+    state.current = hit;
+    targets.forEach((t) => {
+      const on = t === hit;
+      t.a.classList.toggle("is-on", on);
+      if (on) t.a.setAttribute("aria-current", "location");
+      else t.a.removeAttribute("aria-current");
+    });
+    if (nowEl && hit) nowEl.textContent = getSpyLabel(hit.a);
+  }
+
+  function initScrollSpy() {
     const links = $$("[data-spy]");
-    const now = $("[data-runhead]");
-    const targets = links.map((a) => ({ a, el: document.getElementById(a.dataset.spy) })).filter((t) => t.el);
+    const nowEl = $("[data-runhead]");
+    const targets = links
+      .map((a) => ({ a, el: document.getElementById(a.dataset.spy) }))
+      .filter((t) => t.el);
     if (!targets.length) return;
-    let current = null;
-    let ticking = false;
 
-    function label(a) {
-      const title = a.querySelector(".toc-title");
-      return (title ? title.textContent : a.textContent).trim();
-    }
-    function update() {
-      ticking = false;
-      const mark = window.innerHeight * 0.32;
-      let hit = null;
-      targets.forEach((t) => { if (t.el.getBoundingClientRect().top <= mark) hit = t; });
-      if (hit === current) return;
-      current = hit;
-      targets.forEach((t) => {
-        const on = t === hit;
-        t.a.classList.toggle("is-on", on);
-        if (on) t.a.setAttribute("aria-current", "location"); else t.a.removeAttribute("aria-current");
+    const state = { current: null, ticking: false };
+    window.addEventListener("scroll", () => {
+      if (state.ticking) return;
+      state.ticking = true;
+      requestAnimationFrame(() => {
+        state.ticking = false;
+        updateScrollSpy(targets, nowEl, state);
       });
-      if (now) now.textContent = hit ? label(hit.a) : "Contents";
-    }
-    const request = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
-    window.addEventListener("scroll", request, { passive: true });
-    window.addEventListener("resize", request);
-    update();
+    }, { passive: true });
+    updateScrollSpy(targets, nowEl, state);
   }
 
-  /* ---------- Paper edition switch (in memory, this visit only) ---------- */
-  function paper() {
-    const box = $(".paper");
-    if (!box) return;
-    const buttons = $$("[data-theme-set]", box);
-    box.hidden = false;
-    buttons.forEach((btn) => btn.addEventListener("click", () => {
-      document.documentElement.dataset.theme = btn.dataset.themeSet;
-      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-    }));
+  /* ---------- Theme switcher ---------- */
+  function applyTheme(name, buttons) {
+    document.documentElement.dataset.theme = name;
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeSet === name)));
   }
 
-  /* ---------- Key figures: count up once ---------- */
-  function counters() {
-    const els = $$("[data-count]");
-    if (reduceMotion || !("IntersectionObserver" in window)) return;
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (!en.isIntersecting) return;
-        io.unobserve(en.target);
-        const el = en.target;
-        const text = el.textContent;
-        const m = text.match(/\d+/);
-        if (!m) return;
-        const target = Number(m[0]);
-        const t0 = performance.now();
-        const dur = 1000;
-        const tick = (now) => {
-          const k = Math.min(1, (now - t0) / dur);
-          const val = Math.round(target * (1 - Math.pow(1 - k, 3)));
-          el.textContent = text.replace(m[0], String(val));
-          if (k < 1) requestAnimationFrame(tick); else el.textContent = text;
-        };
-        requestAnimationFrame(tick);
-      });
-    }, { threshold: 0.6 });
-    els.forEach((el) => io.observe(el));
-  }
-
-  /* ---------- Selected works: rubric filter ---------- */
-  function rubric() {
-    const list = $(".feature-index");
-    if (!list) return;
-    const chips = $$(".rubric-chip[data-filter]");
-    const items = $$(".feature", list);
-    chips.forEach((chip) => chip.addEventListener("click", () => {
-      const type = chip.dataset.filter;
-      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
-      items.forEach((it) => { it.hidden = type !== "all" && it.dataset.type !== type; });
-    }));
-  }
-
-  /* ---------- Technical appendix: show / hide extra drawings ---------- */
-  function appendix() {
-    const btn = $("[data-more]");
-    const list = $(".app-list");
-    if (!btn || !list) return;
-    const total = $$("li", list).length;
-    btn.addEventListener("click", () => {
-      const collapsed = list.dataset.collapsed === "true";
-      list.dataset.collapsed = String(!collapsed);
-      btn.setAttribute("aria-expanded", String(collapsed));
-      btn.textContent = collapsed ? "Show fewer drawings" : `Show all ${total} drawings`;
+  function initThemeSwitcher() {
+    const group = $(".paper");
+    if (!group) return;
+    group.hidden = false;
+    const buttons = $$("[data-theme-set]", group);
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => applyTheme(btn.dataset.themeSet, buttons));
     });
   }
 
-  /* ---------- "Ink set" reveal: fallback where CSS view() is unsupported ---------- */
-  function reveal() {
-    const marks = $$("[data-ink]");
-    if (reduceMotion || viewTimeline || !("IntersectionObserver" in window)) {
-      marks.forEach((m) => m.classList.add("is-in")); // CSS view() handles it, or no motion
-      return;
+  /* ---------- Key figure counters ---------- */
+  function animateCounter(el) {
+    const raw = el.textContent.trim();
+    const match = raw.match(/^(\d+(?:\.\d+)?)(.*)$/);
+    if (!match) return;
+    const target = Number(match[1]);
+    const suffix = match[2];
+    const decimals = (match[1].split(".")[1] || "").length;
+    const start = performance.now();
+    const duration = 680;
+
+    function tick(now) {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (target * eased).toFixed(decimals) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = raw;
     }
-    document.documentElement.classList.add("ink-io");
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); } });
-    }, { rootMargin: "0px 0px -12% 0px" });
-    marks.forEach((m) => io.observe(m));
+    requestAnimationFrame(tick);
   }
 
-  /* ---------- Viewer dialog ---------- */
-  function viewer() {
+  function initCounters() {
+    const els = $$("[data-count]");
+    if (!els.length || reduceMotion || !("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        animateCounter(entry.target);
+      });
+    }, { threshold: 0.4 });
+    els.forEach((el) => observer.observe(el));
+  }
+
+  /* ---------- Project filter ---------- */
+  function filterProjects(type, cards, chips) {
+    chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.filter === type)));
+    cards.forEach((card) => {
+      card.hidden = !(type === "all" || card.dataset.type === type);
+    });
+  }
+
+  function initProjectFilter() {
+    const chips = $$(".rubric-chip");
+    const cards = $$(".feature");
+    if (!chips.length || !cards.length) return;
+    chips.forEach((chip) => {
+      chip.addEventListener("click", () => filterProjects(chip.dataset.filter, cards, chips));
+    });
+  }
+
+  /* ---------- Reinforcement appendix toggle ---------- */
+  function toggleAppendix(list, button) {
+    const collapsed = list.dataset.collapsed === "true";
+    list.dataset.collapsed = collapsed ? "false" : "true";
+    button.setAttribute("aria-expanded", String(collapsed));
+    button.textContent = collapsed ? "Show fewer drawings" : button.dataset.label;
+  }
+
+  function initAppendixToggle() {
+    const list = $(".app-list");
+    const button = $("[data-more]");
+    if (!list || !button) return;
+    button.dataset.label = button.textContent;
+    button.addEventListener("click", () => toggleAppendix(list, button));
+  }
+
+  /* ---------- Scroll reveal fallback ---------- */
+  function initScrollReveal() {
+    if (reduceMotion || viewTimeline || !("IntersectionObserver" in window)) return;
+    const items = $$(".sec, .feature, .sheet-card, .film, .app-list li");
+    if (!items.length) return;
+    items.forEach((el) => el.setAttribute("data-reveal", ""));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -32px 0px" });
+    items.forEach((el) => observer.observe(el));
+  }
+
+  /* ---------- Gallery & Video Viewer ---------- */
+  function releaseViewerVideo(state) {
+    if (!state.activeVideo) return;
+    state.activeVideo.pause();
+    state.activeVideo.removeAttribute("src");
+    state.activeVideo.load();
+    state.activeVideo = null;
+  }
+
+  function renderVideoSlide(state, item) {
+    const v = document.createElement("video");
+    v.controls = true;
+    v.playsInline = true;
+    v.preload = "none";
+    v.poster = item.video.poster ? getMediaUrl(item.video.poster) : "";
+    v.src = getMediaUrl(item.video.src);
+    v.setAttribute("aria-label", `${item.title} build-up animation`);
+
+    const wrap = document.createElement("div");
+    wrap.className = "vw-video";
+    const plate = document.createElement("span");
+    plate.className = "vw-plate";
+    plate.setAttribute("aria-hidden", "true");
+    plate.textContent = `FILM · ${item.sheet}`;
+
+    state.activeVideo = v;
+    wrap.append(v, plate);
+    state.stage.append(wrap);
+    if (!reduceMotion) playVideoSafely(v);
+    state.count.textContent = `Film ${item.video.duration || ""}`.trim();
+    state.prev.disabled = true;
+    state.next.disabled = item.images.length === 0;
+  }
+
+  function renderImageSlide(state, item, index) {
+    const im = item.images[index];
+    const img = document.createElement("img");
+    img.src = getMediaUrl(im.src);
+    img.width = im.w;
+    img.height = im.h;
+    img.alt = im.alt || `${item.title}, view ${index + 1}`;
+    img.decoding = "async";
+    state.stage.append(img);
+    state.count.textContent = `Plate ${String(index + 1).padStart(2, "0")} / ${String(item.images.length).padStart(2, "0")}`;
+    state.prev.disabled = index === 0 && !item.video;
+    state.next.disabled = index === item.images.length - 1;
+  }
+
+  function renderViewerSlide(state) {
+    const { item, index, mode } = state.current;
+    releaseViewerVideo(state);
+    state.stage.replaceChildren();
+    if (mode === "video" && item.video) {
+      renderVideoSlide(state, item);
+      return;
+    }
+    renderImageSlide(state, item, index);
+  }
+
+  function openViewer(state, slug, index = 0, mode = "image") {
+    const item = state.data[slug];
+    if (!item) return false;
+    state.current = {
+      item,
+      index: Math.max(0, Math.min(index, item.images.length - 1)),
+      mode
+    };
+    $("#viewer-sheet").textContent = `Sheet ${item.sheet}`;
+    $("#viewer-title").textContent = item.title;
+    $("#viewer-meta").textContent = item.meta;
+    renderViewerSlide(state);
+    if (!state.dialog.open) state.dialog.showModal();
+    return true;
+  }
+
+  function stepViewer(state, dir) {
+    if (!state.current) return;
+    const { item } = state.current;
+    if (state.current.mode === "video") {
+      if (dir > 0 && item.images.length) {
+        state.current.mode = "image";
+        state.current.index = 0;
+        renderViewerSlide(state);
+      }
+      return;
+    }
+    const target = state.current.index + dir;
+    if (target < 0) {
+      if (item.video) {
+        state.current.mode = "video";
+        renderViewerSlide(state);
+      }
+      return;
+    }
+    if (target >= item.images.length) return;
+    state.current.index = target;
+    renderViewerSlide(state);
+  }
+
+  function closeViewerCleanup(state) {
+    releaseViewerVideo(state);
+    state.stage.replaceChildren();
+    if (state.opener && document.contains(state.opener)) state.opener.focus();
+  }
+
+  function initViewer() {
     const dialog = $("#viewer");
     const dataEl = $("#viewer-data");
-    if (!dialog || !dataEl || typeof dialog.showModal !== "function") return; // links keep working
+    if (!dialog || !dataEl || typeof dialog.showModal !== "function") return;
 
     let data;
     try { data = JSON.parse(dataEl.textContent); } catch { return; }
 
-    const stage = $("#viewer-stage");
-    const count = $("#viewer-count");
-    const prev = $('[data-step="-1"]', dialog);
-    const next = $('[data-step="1"]', dialog);
-    let current = null; // { item, index, mode: 'image' | 'video' }
-    let opener = null;
-    let activeVideo = null;
-
-    function releaseVideo() {
-      if (!activeVideo) return;
-      activeVideo.pause();
-      activeVideo.removeAttribute("src");
-      activeVideo.load();
-      activeVideo = null;
-    }
-
-    function render() {
-      const { item, index, mode } = current;
-      releaseVideo();
-      stage.replaceChildren();
-      if (mode === "video" && item.video) {
-        const v = document.createElement("video");
-        v.controls = true; v.playsInline = true; v.preload = "none";
-        v.poster = item.video.poster ? mediaUrl(item.video.poster) : "";
-        v.src = mediaUrl(item.video.src);
-        v.setAttribute("aria-label", `${item.title} build-up animation`);
-        // A plate over the top-left corner, where the source renders carry a burned-in caption.
-        const wrap = document.createElement("div");
-        wrap.className = "vw-video";
-        const plate = document.createElement("span");
-        plate.className = "vw-plate";
-        plate.setAttribute("aria-hidden", "true");
-        plate.textContent = `FILM · ${item.sheet}`;
-        activeVideo = v;
-        wrap.append(v, plate);
-        stage.append(wrap);
-        if (!reduceMotion) safePlay(v);
-        count.textContent = `Film ${item.video.duration || ""}`.trim();
-        prev.disabled = true;
-        next.disabled = item.images.length === 0;
-        return;
-      }
-      const im = item.images[index];
-      const img = document.createElement("img");
-      img.src = mediaUrl(im.src); img.width = im.w; img.height = im.h;
-      img.alt = im.alt || `${item.title}, view ${index + 1}`;
-      img.decoding = "async";
-      stage.append(img);
-      count.textContent = `Plate ${String(index + 1).padStart(2, "0")} / ${String(item.images.length).padStart(2, "0")}`;
-      prev.disabled = index === 0 && !item.video;
-      next.disabled = index === item.images.length - 1;
-    }
-
-    function open(slug, index = 0, mode = "image") {
-      const item = data[slug];
-      if (!item) return false;
-      current = { item, index: Math.max(0, Math.min(index, item.images.length - 1)), mode };
-      $("#viewer-sheet").textContent = `Sheet ${item.sheet}`;
-      $("#viewer-title").textContent = item.title;
-      $("#viewer-meta").textContent = item.meta;
-      render();
-      if (!dialog.open) dialog.showModal();
-      return true;
-    }
-
-    function step(dir) {
-      if (!current) return;
-      const { item } = current;
-      if (current.mode === "video") {
-        if (dir > 0 && item.images.length) { current.mode = "image"; current.index = 0; render(); }
-        return;
-      }
-      const target = current.index + dir;
-      if (target < 0) { if (item.video) { current.mode = "video"; render(); } return; }
-      if (target >= item.images.length) return;
-      current.index = target;
-      render();
-    }
+    const state = {
+      dialog,
+      data,
+      stage: $("#viewer-stage"),
+      count: $("#viewer-count"),
+      prev: $('[data-step="-1"]', dialog),
+      next: $('[data-step="1"]', dialog),
+      current: null,
+      opener: null,
+      activeVideo: null
+    };
 
     document.addEventListener("click", (ev) => {
       const trigger = ev.target.closest("[data-open]");
-      if (!trigger || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button > 0) return; // new-tab clicks keep the link
-      if (open(trigger.dataset.open, Number(trigger.dataset.index || 0), trigger.hasAttribute("data-video") ? "video" : "image")) {
+      if (!trigger || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button > 0) return;
+      const mode = trigger.hasAttribute("data-video") ? "video" : "image";
+      if (openViewer(state, trigger.dataset.open, Number(trigger.dataset.index || 0), mode)) {
         ev.preventDefault();
-        opener = trigger;
+        state.opener = trigger;
       }
     });
-    prev.addEventListener("click", () => step(-1));
-    next.addEventListener("click", () => step(1));
+
+    state.prev.addEventListener("click", () => stepViewer(state, -1));
+    state.next.addEventListener("click", () => stepViewer(state, 1));
     $("[data-close]", dialog).addEventListener("click", () => dialog.close());
-    dialog.addEventListener("click", (ev) => { if (ev.target === dialog) dialog.close(); }); // backdrop
+    dialog.addEventListener("click", (ev) => {
+      if (ev.target === dialog) dialog.close();
+    });
     dialog.addEventListener("keydown", (ev) => {
-      if (ev.key === "ArrowRight" || ev.key === "ArrowDown") { ev.preventDefault(); step(1); }
-      if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") { ev.preventDefault(); step(-1); }
+      if (ev.key === "ArrowRight" || ev.key === "ArrowDown") { ev.preventDefault(); stepViewer(state, 1); }
+      if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") { ev.preventDefault(); stepViewer(state, -1); }
     });
-    dialog.addEventListener("close", () => {
-      releaseVideo();
-      stage.replaceChildren();
-      if (opener && document.contains(opener)) opener.focus();
-    });
+    dialog.addEventListener("close", () => closeViewerCleanup(state));
   }
 
-  function init() {
-    spy();
-    paper();
-    counters();
-    rubric();
-    appendix();
-    reveal();
-    viewer();
+  /* ---------- Boot ---------- */
+  function boot() {
+    initScrollSpy();
+    initThemeSwitcher();
+    initCounters();
+    initProjectFilter();
+    initAppendixToggle();
+    initScrollReveal();
+    initViewer();
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-  else init();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
 })();

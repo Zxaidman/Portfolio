@@ -1,0 +1,75 @@
+{
+  "_readme": "The active design system. scripts/render.py (via portfolio.py build) turns this into assets/css/tokens.css. A MINOR replaces this file and restyles assets/css/main.css; a MAJOR also rewrites scripts/render.py and assets/js/main.js. The first theme listed is the default. validate enforces WCAG contrast on every theme. fonts.display and fonts.mono are optional extra stacks (emitted as --font-display and --font-mono).",
+  "name": "Gridline",
+  "introduced": "8.0.0",
+  "concept": "Gridline is a card-based, zero-overflow mobile and desktop BIM portfolio built for user, developer, and agent clarity: modular single-action JS functions, explicit tag and highlight primitives, zero horizontal scroll on mobile, and integrated A1 architectural and structural PDF sheets with title blocks removed.",
+  "fonts": {
+    "stylesheet": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap",
+    "body": "\"Inter\", \"Segoe UI\", Arial, sans-serif",
+    "display": "\"Plus Jakarta Sans\", \"Segoe UI\", Arial, sans-serif",
+    "mono": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, monospace"
+  },
+  "scale": {
+    "--step--1": "clamp(0.78rem, 0.75rem + 0.12vw, 0.88rem)",
+    "--step-0": "clamp(0.98rem, 0.94rem + 0.22vw, 1.1rem)",
+    "--step-1": "clamp(1.18rem, 1.08rem + 0.52vw, 1.55rem)",
+    "--step-2": "clamp(1.65rem, 1.28rem + 1.65vw, 2.8rem)",
+    "--step-3": "clamp(2.45rem, 1.45rem + 4.8vw, 5.8rem)",
+    "--step-display": "clamp(3.2rem, 1.55rem + 8vw, 9rem)",
+    "--step-kpi": "clamp(2.1rem, 1.55rem + 2.1vw, 3.35rem)",
+    "--gutter": "clamp(18px, 3.4vw, 60px)",
+    "--gap": "clamp(14px, 1.7vw, 26px)",
+    "--hdr": "0px",
+    "--measure": "68ch",
+    "--max": "1320px",
+    "--rule": "1px",
+    "--r": "6px",
+    "--bar-h": "48px"
+  },
+  "themes": {
+    "nordic": {
+      "scheme": "dark",
+      "paper": "#0b1920",
+      "panel": "#132630",
+      "ink": "#f1f8fa",
+      "muted": "#b6cdd6",
+      "line": "#3d5a68",
+      "accent": "#2dd4bf",
+      "on-accent": "#042f2e",
+      "viewport": "#081217"
+    },
+    "daylight": {
+      "scheme": "light",
+      "paper": "#eaf0e4",
+      "panel": "#f8faf5",
+      "ink": "#1a2412",
+      "muted": "#46563b",
+      "line": "#8b9c7e",
+      "accent": "#3f6212",
+      "on-accent": "#ffffff",
+      "viewport": "#dfe7d6"
+    },
+    "sandstone": {
+      "scheme": "light",
+      "paper": "#dff3f8",
+      "panel": "#f5fcfe",
+      "ink": "#0c252e",
+      "muted": "#345966",
+      "line": "#7ba3b0",
+      "accent": "#0e7490",
+      "on-accent": "#ffffff",
+      "viewport": "#d0eaf2"
+    },
+    "obsidian": {
+      "scheme": "dark",
+      "paper": "#16131c",
+      "panel": "#221e2b",
+      "ink": "#f7f5fa",
+      "muted": "#cbc4d8",
+      "line": "#524a63",
+      "accent": "#fb923c",
+      "on-accent": "#2c1102",
+      "viewport": "#100e15"
+    }
+  }
+}
