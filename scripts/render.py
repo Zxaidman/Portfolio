@@ -214,14 +214,14 @@ def leader(profile: dict) -> str:
     )
     return f"""
 <section class="sec sec-leader" id="about" aria-labelledby="leader-title">
-  {section_head("about", "leader-title", "The practice", "Concrete, modeled to the bar")}
+  {section_head("about", "leader-title", "The practice", "Architecture & Structure, modeled for site")}
   <div class="leader-grid">
     <div class="leader-body">
       <p class="leader-lede card"><span class="dropcap" aria-hidden="true">{drop}</span><span class="sr">{drop}</span>{rest}</p>
       <div class="cv">{jobs}</div>
     </div>
     <aside class="leader-aside">
-      <blockquote class="pull card card--highlight"><p>“Rebar modeled precisely enough to schedule straight from the model.”</p></blockquote>
+      <blockquote class="pull card card--highlight"><p>“Architectural plans and structural rebar modeled cleanly enough to issue and schedule straight from Revit.”</p></blockquote>
       <dl class="disciplines">{skills}</dl>
       <div class="edu card">
         <h3 class="mono">Education</h3>{edu}
@@ -357,7 +357,7 @@ def technical_sheets(sheets: list[dict]) -> str:
         )
     return f"""
 <section class="sec sec-sheets" id="sheets" aria-labelledby="sheets-title">
-  {section_head("sheets", "sheets-title", f"GFC &amp; Structural · {len(sheets)} A1 sheets", "Production drawing sheets", note="Full A1 architectural and structural floor layouts exported from Revit with title blocks completely removed for confidentiality.")}
+  {section_head("sheets", "sheets-title", f"Architecture &amp; Structure · {len(sheets)} A1 sheets", "Production drawing sheets", note="Full A1 architectural and structural floor layouts exported from Revit with title blocks completely removed for confidentiality.")}
   <div class="sheets-grid">{"".join(cards)}</div>
 </section>"""
 
@@ -432,7 +432,7 @@ def colophon(site: dict, profile: dict) -> str:
 </section>"""
     correspondence = f"""
 <section class="sec sec-contact" id="contact" aria-labelledby="contact-title">
-  {section_head("contact", "contact-title", "Correspondence", "A model to build, a BBS to schedule, clashes to clear")}
+  {section_head("contact", "contact-title", "Correspondence", "A Revit model to build, GFC sheets to issue, clashes to clear")}
   <div class="corr card card--highlight">
     <a class="corr-mail" href="mailto:{e(profile["email"])}"><span class="corr-dot" aria-hidden="true"></span>{e(profile["email"])}</a>
     <p class="corr-links">

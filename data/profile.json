@@ -16,11 +16,11 @@
     },
     {
       "value": "LOD 350",
-      "label": "structural detail"
+      "label": "Architecture & Structure"
     },
     {
-      "value": "BBS + BOQ",
-      "label": "straight from the model"
+      "value": "GFC + BBS",
+      "label": "plans, schedules & BOQ"
     }
   ],
   "experience": [
@@ -53,8 +53,8 @@
     {
       "group": "Modeling",
       "items": [
-        "Revit Structure",
         "Revit Architecture",
+        "Revit Structure",
         "LOD 350",
         "Rebar detailing",
         "Parametric families"
