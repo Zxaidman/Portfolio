@@ -1,5 +1,8 @@
 ## [8.0.0] — 2026-12-12
 
+## 8.4.0 (2026-12-13)
+- Extended `s08` (`A-005`, G+14 residential tower model) with architectural 3D, facade elevation detail, and CAD section views.
+
 ## 8.3.0 (2026-12-13)
 - Added KSA G+1 kindergarten project (`x05`, `A-019`) and ordered all international projects (`x03`, `x04`, `x05`) at the top.
 

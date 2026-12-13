@@ -455,11 +455,29 @@
       "slug": "s08",
       "sheet": "A-005",
       "title": "G+14 residential tower model",
-      "kind": "Luxury Residential Tower",
+      "kind": "Architectural & Structural Modelling",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Premium residential tower modelled to LOD 350 with reinforcement documentation and quantity takeoff.",
+      "summary": "Architectural and structural Revit model of a G+14 luxury residential tower in Mumbai, including full 3D facade, balcony and rooftop amenity modeling, CAD section coordination, and LOD 350 reinforcement documentation with quantity takeoff.",
       "images": [
+        {
+          "src": "media/projects/s08/arch-01.png",
+          "thumb": "media/projects/s08/arch-01-thumb.png",
+          "w": 393,
+          "h": 626
+        },
+        {
+          "src": "media/projects/s08/arch-02.png",
+          "thumb": "media/projects/s08/arch-02-thumb.png",
+          "w": 398,
+          "h": 403
+        },
+        {
+          "src": "media/projects/s08/arch-03.png",
+          "thumb": "media/projects/s08/arch-03-thumb.png",
+          "w": 325,
+          "h": 612
+        },
         {
           "src": "media/projects/s08/slide-08-01.jpg",
           "thumb": "media/projects/s08/slide-08-01-thumb.jpg",
