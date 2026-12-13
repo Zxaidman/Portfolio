@@ -1,5 +1,8 @@
 ## [8.0.0] — 2026-12-12
 
+## 8.2.0 (2026-12-13)
+- Added KSA 27th-floor penthouse Scan-to-BIM project (`x04`, `A-018`) with point-cloud, Revit BIM model, and comparison views.
+
 ## 8.1.0 (2026-12-13)
 - Added client-safe UAE G+8 hospitality resort CAD-to-BIM project (`x03`, `A-017`) with 9 architectural, structural, podium, typical floor, and rooftop terrace views.
 - **Design system (`Gridline`)**: Card-based mobile & desktop redesign with zero horizontal scroll (`overflow-x: clip`, responsive `min(100%, ...)` grids).

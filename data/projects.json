@@ -68,6 +68,37 @@
       "video": null
     },
     {
+      "slug": "x04",
+      "sheet": "A-018",
+      "title": "27th-floor penthouse scan-to-BIM model",
+      "kind": "Scan-to-BIM & Architectural Modelling",
+      "type": "Residential / Penthouse",
+      "location": "KSA",
+      "summary": "Independently executed Scan-to-BIM Revit model for a 27th-floor penthouse in Saudi Arabia, authored directly from laser point-cloud data. Models the sloped louvered roof canopy and steel framing, angled perimeter curtain-wall facade, interior core partitions, columns, and staircase.",
+      "stage_model": null,
+      "images": [
+        {
+          "src": "media/extra/x04/01.png",
+          "thumb": "media/extra/x04/01-thumb.png",
+          "w": 949,
+          "h": 670
+        },
+        {
+          "src": "media/extra/x04/02.png",
+          "thumb": "media/extra/x04/02-thumb.png",
+          "w": 617,
+          "h": 428
+        },
+        {
+          "src": "media/extra/x04/03.png",
+          "thumb": "media/extra/x04/03-thumb.png",
+          "w": 1024,
+          "h": 576
+        }
+      ],
+      "video": null
+    },
+    {
       "slug": "x01",
       "sheet": "A-015",
       "title": "G+4 residential building model",
