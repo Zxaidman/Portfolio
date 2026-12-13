@@ -1,71 +1,75 @@
 {
   "projects": [
     {
-      "slug": "x03",
-      "sheet": "A-017",
+      "slug": "s04",
+      "sheet": "A-001",
       "title": "G+8 hospitality resort model",
       "kind": "Architectural & Structural Modelling",
       "type": "Hospitality",
       "location": "UAE",
-      "summary": "Coordinated architectural and structural CAD-to-BIM Revit model for a G+8 resort development in the UAE. Covers deep pile foundations, multi-level podium with vehicle ramp and landscaped pool deck, eight typical guestroom floors with curved balconies, and a rooftop pergola terrace.",
-      "stage_model": null,
+      "summary": "Coordinated architectural and structural CAD-to-BIM Revit model for a G+8 resort development in the UAE. Covers deep pile foundations, multi-level podium with vehicle ramp and landscaped pool deck, eight typical guestroom floors with curved balconies, rooftop pergola terrace, sheets, and BOQ.",
       "images": [
         {
-          "src": "media/extra/x03/01.png",
-          "thumb": "media/extra/x03/01-thumb.png",
+          "src": "media/projects/s04/resort-01.png",
+          "thumb": "media/projects/s04/resort-01-thumb.png",
           "w": 726,
           "h": 1024
         },
         {
-          "src": "media/extra/x03/02.png",
-          "thumb": "media/extra/x03/02-thumb.png",
+          "src": "media/projects/s04/resort-02.png",
+          "thumb": "media/projects/s04/resort-02-thumb.png",
           "w": 1024,
           "h": 499
         },
         {
-          "src": "media/extra/x03/03.png",
-          "thumb": "media/extra/x03/03-thumb.png",
+          "src": "media/projects/s04/resort-03.png",
+          "thumb": "media/projects/s04/resort-03-thumb.png",
           "w": 1024,
           "h": 499
         },
         {
-          "src": "media/extra/x03/04.png",
-          "thumb": "media/extra/x03/04-thumb.png",
+          "src": "media/projects/s04/resort-04.png",
+          "thumb": "media/projects/s04/resort-04-thumb.png",
           "w": 1024,
           "h": 499
         },
         {
-          "src": "media/extra/x03/05.png",
-          "thumb": "media/extra/x03/05-thumb.png",
+          "src": "media/projects/s04/resort-05.png",
+          "thumb": "media/projects/s04/resort-05-thumb.png",
           "w": 734,
           "h": 1024
         },
         {
-          "src": "media/extra/x03/06.png",
-          "thumb": "media/extra/x03/06-thumb.png",
+          "src": "media/projects/s04/resort-06.png",
+          "thumb": "media/projects/s04/resort-06-thumb.png",
           "w": 1024,
           "h": 499
         },
         {
-          "src": "media/extra/x03/07.png",
-          "thumb": "media/extra/x03/07-thumb.png",
+          "src": "media/projects/s04/resort-07.png",
+          "thumb": "media/projects/s04/resort-07-thumb.png",
           "w": 1024,
           "h": 499
         },
         {
-          "src": "media/extra/x03/08.png",
-          "thumb": "media/extra/x03/08-thumb.png",
+          "src": "media/projects/s04/resort-08.png",
+          "thumb": "media/projects/s04/resort-08-thumb.png",
           "w": 1024,
           "h": 499
         },
         {
-          "src": "media/extra/x03/09.png",
-          "thumb": "media/extra/x03/09-thumb.png",
+          "src": "media/projects/s04/resort-09.png",
+          "thumb": "media/projects/s04/resort-09-thumb.png",
           "w": 1024,
           "h": 499
         }
       ],
-      "video": null
+      "video": {
+        "src": "media/video/s04.mp4",
+        "poster": "media/video/s04-poster.jpg",
+        "duration": "0:30",
+        "kind": "4D simulation"
+      }
     },
     {
       "slug": "x04",
@@ -94,6 +98,18 @@
           "thumb": "media/extra/x04/03-thumb.png",
           "w": 1024,
           "h": 576
+        },
+        {
+          "src": "media/extra/x04/04.png",
+          "thumb": "media/extra/x04/04-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x04/05.png",
+          "thumb": "media/extra/x04/05-thumb.png",
+          "w": 1024,
+          "h": 499
         }
       ],
       "video": null
@@ -226,53 +242,6 @@
         }
       ],
       "video": null
-    },
-    {
-      "slug": "s04",
-      "sheet": "A-001",
-      "title": "G+8 podium tower model",
-      "kind": "Architectural & Structural Modelling",
-      "type": "Other",
-      "location": "UAE",
-      "summary": "Complete architectural and structural Revit modelling package for a UAE development \u2014 model, sheets and BOQ delivered construction-ready.",
-      "images": [
-        {
-          "src": "media/projects/s04/slide-04-01.jpg",
-          "thumb": "media/projects/s04/slide-04-01-thumb.jpg",
-          "w": 1278,
-          "h": 1800
-        },
-        {
-          "src": "media/projects/s04/slide-04-02.jpg",
-          "thumb": "media/projects/s04/slide-04-02-thumb.jpg",
-          "w": 551,
-          "h": 954
-        },
-        {
-          "src": "media/projects/s04/slide-04-03.jpg",
-          "thumb": "media/projects/s04/slide-04-03-thumb.jpg",
-          "w": 639,
-          "h": 313
-        },
-        {
-          "src": "media/projects/s04/slide-04-04.jpg",
-          "thumb": "media/projects/s04/slide-04-04-thumb.jpg",
-          "w": 640,
-          "h": 313
-        },
-        {
-          "src": "media/projects/s04/slide-04-05.jpg",
-          "thumb": "media/projects/s04/slide-04-05-thumb.jpg",
-          "w": 640,
-          "h": 296
-        }
-      ],
-      "video": {
-        "src": "media/video/s04.mp4",
-        "poster": "media/video/s04-poster.jpg",
-        "duration": "0:30",
-        "kind": "4D simulation"
-      }
     },
     {
       "slug": "s05",
