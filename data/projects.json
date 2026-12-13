@@ -99,6 +99,25 @@
       "video": null
     },
     {
+      "slug": "x05",
+      "sheet": "A-019",
+      "title": "G+1 kindergarten building model",
+      "kind": "Architectural & Structural Modelling",
+      "type": "Institutional",
+      "location": "KSA",
+      "summary": "Coordinated architectural and structural Revit model for a G+1 kindergarten facility in Saudi Arabia. Features pad foundations, tapered cylindrical entrance tower, glazed geodesic dome, cantilevered courtyard pergola, custom geometric openings, skylights, and perimeter compound wall.",
+      "stage_model": null,
+      "images": [
+        {
+          "src": "media/extra/x05/01.png",
+          "thumb": "media/extra/x05/01-thumb.png",
+          "w": 922,
+          "h": 566
+        }
+      ],
+      "video": null
+    },
+    {
       "slug": "x01",
       "sheet": "A-015",
       "title": "G+4 residential building model",

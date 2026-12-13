@@ -1,5 +1,8 @@
 ## [8.0.0] — 2026-12-12
 
+## 8.3.0 (2026-12-13)
+- Added KSA G+1 kindergarten project (`x05`, `A-019`) and ordered all international projects (`x03`, `x04`, `x05`) at the top.
+
 ## 8.2.0 (2026-12-13)
 - Added KSA 27th-floor penthouse Scan-to-BIM project (`x04`, `A-018`) with point-cloud, Revit BIM model, and comparison views.
 
