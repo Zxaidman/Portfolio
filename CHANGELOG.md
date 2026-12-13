@@ -1,4 +1,7 @@
 ## [8.0.0] — 2026-12-12
+
+## 8.1.0 (2026-12-13)
+- Added client-safe UAE G+8 hospitality resort CAD-to-BIM project (`x03`, `A-017`) with 9 architectural, structural, podium, typical floor, and rooftop terrace views.
 - **Design system (`Gridline`)**: Card-based mobile & desktop redesign with zero horizontal scroll (`overflow-x: clip`, responsive `min(100%, ...)` grids).
 - **Tag & Highlight System**: Explicit `.tag`, `.tag--accent`, `.tag--highlight`, and `.card--highlight` primitives across Experience, Skills, Projects, and Technical Sheets.
 - **DX / AX**: Refactored `assets/js/main.js` and `scripts/render.py` so each function performs one action.

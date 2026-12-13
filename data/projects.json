@@ -1,6 +1,73 @@
 {
   "projects": [
     {
+      "slug": "x03",
+      "sheet": "A-017",
+      "title": "G+8 hospitality resort model",
+      "kind": "Architectural & Structural Modelling",
+      "type": "Hospitality",
+      "location": "UAE",
+      "summary": "Coordinated architectural and structural CAD-to-BIM Revit model for a G+8 resort development in the UAE. Covers deep pile foundations, multi-level podium with vehicle ramp and landscaped pool deck, eight typical guestroom floors with curved balconies, and a rooftop pergola terrace.",
+      "stage_model": null,
+      "images": [
+        {
+          "src": "media/extra/x03/01.png",
+          "thumb": "media/extra/x03/01-thumb.png",
+          "w": 726,
+          "h": 1024
+        },
+        {
+          "src": "media/extra/x03/02.png",
+          "thumb": "media/extra/x03/02-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x03/03.png",
+          "thumb": "media/extra/x03/03-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x03/04.png",
+          "thumb": "media/extra/x03/04-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x03/05.png",
+          "thumb": "media/extra/x03/05-thumb.png",
+          "w": 734,
+          "h": 1024
+        },
+        {
+          "src": "media/extra/x03/06.png",
+          "thumb": "media/extra/x03/06-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x03/07.png",
+          "thumb": "media/extra/x03/07-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x03/08.png",
+          "thumb": "media/extra/x03/08-thumb.png",
+          "w": 1024,
+          "h": 499
+        },
+        {
+          "src": "media/extra/x03/09.png",
+          "thumb": "media/extra/x03/09-thumb.png",
+          "w": 1024,
+          "h": 499
+        }
+      ],
+      "video": null
+    },
+    {
       "slug": "x01",
       "sheet": "A-015",
       "title": "G+4 residential building model",
@@ -117,7 +184,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Other",
       "location": "UAE",
-      "summary": "Complete architectural and structural Revit modelling package for a UAE development — model, sheets and BOQ delivered construction-ready.",
+      "summary": "Complete architectural and structural Revit modelling package for a UAE development \u2014 model, sheets and BOQ delivered construction-ready.",
       "images": [
         {
           "src": "media/projects/s04/slide-04-01.jpg",
@@ -241,7 +308,7 @@
       "kind": "Luxury Residential",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Luxury residential tower — architectural & structural modelling with coordinated layout sheets and BOQ extraction.",
+      "summary": "Luxury residential tower \u2014 architectural & structural modelling with coordinated layout sheets and BOQ extraction.",
       "images": [
         {
           "src": "media/projects/s06/slide-06-01.jpg",
@@ -382,7 +449,7 @@
       "kind": "Residential",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Residential development — full Revit modelling, BBS for beam, footing and slab, and GFC drawing issuance.",
+      "summary": "Residential development \u2014 full Revit modelling, BBS for beam, footing and slab, and GFC drawing issuance.",
       "images": [
         {
           "src": "media/projects/s09/slide-09-01.jpg",
@@ -476,7 +543,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Residential",
       "location": "Bhopal",
-      "summary": "Bhopal residential development — complete architectural and structural Revit model with layout sheets and quantity extraction.",
+      "summary": "Bhopal residential development \u2014 complete architectural and structural Revit model with layout sheets and quantity extraction.",
       "images": [
         {
           "src": "media/projects/s11/slide-11-01.jpg",
@@ -564,7 +631,7 @@
       "kind": "Sale & Rehab Building",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Sale and rehab building package — architectural & structural modelling with reinforcement detailing and BOQ output.",
+      "summary": "Sale and rehab building package \u2014 architectural & structural modelling with reinforcement detailing and BOQ output.",
       "images": [
         {
           "src": "media/projects/s13/slide-13-01.jpg",
@@ -634,7 +701,7 @@
       "kind": "Commercial Tower",
       "type": "Commercial",
       "location": "",
-      "summary": "Commercial business tower — architectural and structural BIM delivery with clash-free coordination and documentation.",
+      "summary": "Commercial business tower \u2014 architectural and structural BIM delivery with clash-free coordination and documentation.",
       "images": [
         {
           "src": "media/projects/s15/slide-15-01.jpg",
@@ -669,7 +736,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Other",
       "location": "",
-      "summary": "Revit architectural and structural model with coordinated model views — full-model renders, sections and construction-ready documentation across the development.",
+      "summary": "Revit architectural and structural model with coordinated model views \u2014 full-model renders, sections and construction-ready documentation across the development.",
       "images": [
         {
           "src": "media/projects/s21/slide-21-01.jpg",
@@ -710,7 +777,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Other",
       "location": "",
-      "summary": "Complete architectural and structural Revit model — full-model overviews with architecture and structure coordination shown across detailed views.",
+      "summary": "Complete architectural and structural Revit model \u2014 full-model overviews with architecture and structure coordination shown across detailed views.",
       "images": [
         {
           "src": "media/projects/s22/slide-22-01.jpg",
