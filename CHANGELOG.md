@@ -1,5 +1,8 @@
 ## [8.0.0] — 2026-12-12
 
+## 8.6.0 (2026-12-13)
+- Synced `data/site.json` `revisions`, `date`, and `featured` (`s04`) so the Editions section on `index.html` reflects all `v8.x` updates.
+
 ## 8.5.0 (2026-12-13)
 - Merged `x03` into `s04` (`A-001`, UAE G+8 hospitality resort) with 9 unique high-res views and no duplicates.
 - Added 2 additional KSA 27th-floor penthouse BIM views to `x04` (`A-018`).

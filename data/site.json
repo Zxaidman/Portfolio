@@ -1,5 +1,5 @@
 {
-  "featured": "s15",
+  "featured": "s04",
   "theme": "nordic",
   "reel": [
     "s15",
@@ -17,43 +17,33 @@
     "s13",
     "s14"
   ],
-  "version": "8.5.0",
-  "date": "2026-12-12",
+  "version": "8.6.0",
+  "date": "2026-12-13",
   "revisions": [
+    {
+      "rev": "8.6.0",
+      "date": "2026-12-13",
+      "note": "Synced Editions list, date, featured UAE G+8 resort (s04), and full rebuilt index.html"
+    },
+    {
+      "rev": "8.5.0",
+      "date": "2026-12-13",
+      "note": "Merged UAE G+8 hospitality resort into s04 (A-001, 9 unique views) and added 2 KSA penthouse views to x04 (A-018)"
+    },
+    {
+      "rev": "8.4.0",
+      "date": "2026-12-13",
+      "note": "Extended s08 (A-005, G+14 residential tower) with architectural 3D, facade detail, and CAD section views"
+    },
+    {
+      "rev": "8.3.0",
+      "date": "2026-12-13",
+      "note": "Added KSA 27th-floor penthouse Scan-to-BIM (x04) and KSA G+1 kindergarten (x05) at top of portfolio"
+    },
     {
       "rev": "8.0.0",
       "date": "2026-12-12",
       "note": "Gridline v8.0.0: Card-based mobile & desktop redesign, zero horizontal scroll, tag & highlight system, single-action JS modules, and title-block-hidden A1 sheet PDFs"
-    },
-    {
-      "rev": "7.2.0",
-      "date": "2026-12-12",
-      "note": "Sync profile, experience (3.5+ yrs + internship), skills (CADS RC, Revit C# Plugin), LinkedIn, and spelling with Resume v1.4.1"
-    },
-    {
-      "rev": "7.1.0",
-      "date": "2026-11-07",
-      "note": "Datum field atlas design system. Featured G+33 commercial tower model, blueprint theme, hero s12"
-    },
-    {
-      "rev": "7.0.0",
-      "date": "2026-10-28",
-      "note": "Monograph design system. Featured G+35 sale and rehab building model, risograph theme, hero s11"
-    },
-    {
-      "rev": "6.1.2",
-      "date": "2026-10-27",
-      "note": "Featured G+20 sea-facing residential tower model, grout theme, hero s10"
-    },
-    {
-      "rev": "6.1.1",
-      "date": "2026-10-27",
-      "note": "Featured G+10 residential block model, hollowcore theme, hero s09"
-    },
-    {
-      "rev": "6.1.0",
-      "date": "2026-10-27",
-      "note": "Precast yard design system. Featured G+8 residential building model, yard theme, hero m1"
     }
   ],
   "slot": "2026-11-07 morning",
