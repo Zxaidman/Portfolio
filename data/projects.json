@@ -134,6 +134,67 @@
       "video": null
     },
     {
+      "slug": "x06",
+      "sheet": "A-020",
+      "title": "Stilt + 14 residential housing tower model",
+      "kind": "Architectural & Structural Modelling",
+      "type": "Residential",
+      "location": "Mumbai",
+      "summary": "Coordinated architectural and structural Revit model for a Stilt + 14 residential housing tower in Mumbai. Covers stilt-level podium columns, double-loaded corridor typical floor plates with dual lift and staircase cores, cantilevered refuge balconies, terrace overhead tank framing, and full 3D cutaway sections.",
+      "stage_model": null,
+      "images": [
+        {
+          "src": "media/extra/x06/01.png",
+          "thumb": "media/extra/x06/01-thumb.png",
+          "w": 1600,
+          "h": 1201
+        },
+        {
+          "src": "media/extra/x06/02.png",
+          "thumb": "media/extra/x06/02-thumb.png",
+          "w": 1600,
+          "h": 1056
+        },
+        {
+          "src": "media/extra/x06/03.png",
+          "thumb": "media/extra/x06/03-thumb.png",
+          "w": 1600,
+          "h": 1123
+        },
+        {
+          "src": "media/extra/x06/04.png",
+          "thumb": "media/extra/x06/04-thumb.png",
+          "w": 1600,
+          "h": 1389
+        },
+        {
+          "src": "media/extra/x06/05.png",
+          "thumb": "media/extra/x06/05-thumb.png",
+          "w": 1600,
+          "h": 1280
+        },
+        {
+          "src": "media/extra/x06/06.png",
+          "thumb": "media/extra/x06/06-thumb.png",
+          "w": 1600,
+          "h": 1564
+        },
+        {
+          "src": "media/extra/x06/07.png",
+          "thumb": "media/extra/x06/07-thumb.png",
+          "w": 1600,
+          "h": 1245
+        },
+        {
+          "src": "media/extra/x06/08.png",
+          "thumb": "media/extra/x06/08-thumb.png",
+          "w": 1600,
+          "h": 325
+        }
+      ],
+      "video": null
+    },
+    {
       "slug": "x01",
       "sheet": "A-015",
       "title": "G+4 residential building model",
@@ -327,7 +388,7 @@
       "kind": "Luxury Residential",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Luxury residential tower \u2014 architectural & structural modelling with coordinated layout sheets and BOQ extraction.",
+      "summary": "Luxury residential tower — architectural & structural modelling with coordinated layout sheets and BOQ extraction.",
       "images": [
         {
           "src": "media/projects/s06/slide-06-01.jpg",
@@ -486,7 +547,7 @@
       "kind": "Residential",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Residential development \u2014 full Revit modelling, BBS for beam, footing and slab, and GFC drawing issuance.",
+      "summary": "Residential development — full Revit modelling, BBS for beam, footing and slab, and GFC drawing issuance.",
       "images": [
         {
           "src": "media/projects/s09/slide-09-01.jpg",
@@ -580,7 +641,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Residential",
       "location": "Bhopal",
-      "summary": "Bhopal residential development \u2014 complete architectural and structural Revit model with layout sheets and quantity extraction.",
+      "summary": "Bhopal residential development — complete architectural and structural Revit model with layout sheets and quantity extraction.",
       "images": [
         {
           "src": "media/projects/s11/slide-11-01.jpg",
@@ -668,7 +729,7 @@
       "kind": "Sale & Rehab Building",
       "type": "Residential",
       "location": "Mumbai",
-      "summary": "Sale and rehab building package \u2014 architectural & structural modelling with reinforcement detailing and BOQ output.",
+      "summary": "Sale and rehab building package — architectural & structural modelling with reinforcement detailing and BOQ output.",
       "images": [
         {
           "src": "media/projects/s13/slide-13-01.jpg",
@@ -738,7 +799,7 @@
       "kind": "Commercial Tower",
       "type": "Commercial",
       "location": "",
-      "summary": "Commercial business tower \u2014 architectural and structural BIM delivery with clash-free coordination and documentation.",
+      "summary": "Commercial business tower — architectural and structural BIM delivery with clash-free coordination and documentation.",
       "images": [
         {
           "src": "media/projects/s15/slide-15-01.jpg",
@@ -773,7 +834,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Other",
       "location": "",
-      "summary": "Revit architectural and structural model with coordinated model views \u2014 full-model renders, sections and construction-ready documentation across the development.",
+      "summary": "Revit architectural and structural model with coordinated model views — full-model renders, sections and construction-ready documentation across the development.",
       "images": [
         {
           "src": "media/projects/s21/slide-21-01.jpg",
@@ -814,7 +875,7 @@
       "kind": "Architectural & Structural Modelling",
       "type": "Other",
       "location": "",
-      "summary": "Complete architectural and structural Revit model \u2014 full-model overviews with architecture and structure coordination shown across detailed views.",
+      "summary": "Complete architectural and structural Revit model — full-model overviews with architecture and structure coordination shown across detailed views.",
       "images": [
         {
           "src": "media/projects/s22/slide-22-01.jpg",

@@ -17,9 +17,14 @@
     "s13",
     "s14"
   ],
-  "version": "8.6.0",
-  "date": "2026-12-13",
+  "version": "8.7.0",
+  "date": "2026-12-14",
   "revisions": [
+    {
+      "rev": "8.7.0",
+      "date": "2026-12-14",
+      "note": "Added Stilt + 14 residential housing tower model (x06, A-020) with 8 architectural and structural views"
+    },
     {
       "rev": "8.6.0",
       "date": "2026-12-13",
